@@ -1,0 +1,653 @@
+{
+  "summary": {
+    "tag": "decide",
+    "device": "cpu",
+    "count": 65,
+    "cold": 15.33,
+    "median": 461.998,
+    "p95": 500.233,
+    "peak_MB": 4349,
+    "gpu_MB": 0,
+    "raw": {
+      "correct": 46,
+      "wrong_actions": 19,
+      "missed": 0,
+      "by_group": {
+        "direct": {
+          "correct": 13,
+          "wrong_actions": 0,
+          "missed": 0
+        },
+        "flexible": {
+          "correct": 19,
+          "wrong_actions": 1,
+          "missed": 0
+        },
+        "misheard": {
+          "correct": 12,
+          "wrong_actions": 0,
+          "missed": 0
+        },
+        "abstain": {
+          "correct": 2,
+          "wrong_actions": 18,
+          "missed": 0
+        }
+      }
+    },
+    "guarded": {
+      "correct": 48,
+      "wrong_actions": 0,
+      "missed": 17,
+      "by_group": {
+        "direct": {
+          "correct": 13,
+          "wrong_actions": 0,
+          "missed": 0
+        },
+        "flexible": {
+          "correct": 15,
+          "wrong_actions": 0,
+          "missed": 5
+        },
+        "misheard": {
+          "correct": 0,
+          "wrong_actions": 0,
+          "missed": 12
+        },
+        "abstain": {
+          "correct": 20,
+          "wrong_actions": 0,
+          "missed": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": "direct",
+      "expected": "spotify",
+      "phrase": "Open Spotify.",
+      "raw": "spotify",
+      "ms": 454.137,
+      "guarded": "spotify",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "spotify",
+      "phrase": "Launch Spotify",
+      "raw": "spotify",
+      "ms": 441.355,
+      "guarded": "spotify",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "spotify",
+      "phrase": "Start Spotify!",
+      "raw": "spotify",
+      "ms": 491.352,
+      "guarded": "spotify",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "notepad",
+      "phrase": "Open Notepad",
+      "raw": "notepad",
+      "ms": 484.965,
+      "guarded": "notepad",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "notepad",
+      "phrase": "Please launch Notepad",
+      "raw": "notepad",
+      "ms": 473.157,
+      "guarded": "notepad",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "notepad",
+      "phrase": "Start Notepad.",
+      "raw": "notepad",
+      "ms": 486.419,
+      "guarded": "notepad",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "chrome",
+      "phrase": "Open Google Chrome",
+      "raw": "chrome",
+      "ms": 441.524,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "chrome",
+      "phrase": "Launch Chrome",
+      "raw": "chrome",
+      "ms": 412.871,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "chrome",
+      "phrase": "Can you open Chrome?",
+      "raw": "chrome",
+      "ms": 483.687,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "min",
+      "phrase": "Minimize Spotify",
+      "raw": "min",
+      "ms": 508.585,
+      "guarded": "min",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "min",
+      "phrase": "Please minimize Spotify",
+      "raw": "min",
+      "ms": 485.314,
+      "guarded": "min",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "max",
+      "phrase": "Maximize Notepad",
+      "raw": "max",
+      "ms": 461.495,
+      "guarded": "max",
+      "confirm": null
+    },
+    {
+      "group": "direct",
+      "expected": "max",
+      "phrase": "Could you maximize Notepad?",
+      "raw": "max",
+      "ms": 483.575,
+      "guarded": "max",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "spotify",
+      "phrase": "Bring up Spotify",
+      "raw": "spotify",
+      "ms": 465.631,
+      "guarded": "spotify",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "spotify",
+      "phrase": "Can you pull up Spotify?",
+      "raw": "spotify",
+      "ms": 403.487,
+      "guarded": "spotify",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "spotify",
+      "phrase": "I want to use Spotify",
+      "raw": "spotify",
+      "ms": 474.616,
+      "guarded": "spotify",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "spotify",
+      "phrase": "Fire up Spotify for me",
+      "raw": "spotify",
+      "ms": 459.475,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "notepad",
+      "phrase": "Get Notepad on screen",
+      "raw": "notepad",
+      "ms": 433.552,
+      "guarded": "notepad",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "notepad",
+      "phrase": "Pop open Notepad",
+      "raw": "notepad",
+      "ms": 474.947,
+      "guarded": "notepad",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "notepad",
+      "phrase": "Bring Notepad back",
+      "raw": "notepad",
+      "ms": 449.701,
+      "guarded": "notepad",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "notepad",
+      "phrase": "I'd like to use Notepad",
+      "raw": "notepad",
+      "ms": 488.016,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "chrome",
+      "phrase": "Get me Chrome",
+      "raw": "chrome",
+      "ms": 500.233,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "chrome",
+      "phrase": "Show Google Chrome",
+      "raw": "chrome",
+      "ms": 476.035,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "chrome",
+      "phrase": "Could you open up Chrome?",
+      "raw": "chrome",
+      "ms": 421.546,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "chrome",
+      "phrase": "Bring Chrome to the front",
+      "raw": "chrome",
+      "ms": 471.704,
+      "guarded": "chrome",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "min",
+      "phrase": "Hide Spotify",
+      "raw": "min",
+      "ms": 452.377,
+      "guarded": "min",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "min",
+      "phrase": "Put Spotify away",
+      "raw": "min",
+      "ms": 451.387,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "min",
+      "phrase": "Minimise Spotify",
+      "raw": "min",
+      "ms": 445.096,
+      "guarded": "min",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "min",
+      "phrase": "Send Spotify to the taskbar",
+      "raw": "spotify",
+      "ms": 459.962,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "max",
+      "phrase": "Make Notepad bigger",
+      "raw": "max",
+      "ms": 464.823,
+      "guarded": "max",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "max",
+      "phrase": "Expand Notepad",
+      "raw": "max",
+      "ms": 474.351,
+      "guarded": "max",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "max",
+      "phrase": "Maximise Notepad",
+      "raw": "max",
+      "ms": 468.66,
+      "guarded": "max",
+      "confirm": null
+    },
+    {
+      "group": "flexible",
+      "expected": "max",
+      "phrase": "Make Notepad fill my screen",
+      "raw": "max",
+      "ms": 516.655,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "misheard",
+      "expected": "spotify",
+      "phrase": "Open Spot If I.",
+      "raw": "spotify",
+      "ms": 461.998,
+      "guarded": "none",
+      "confirm": "open spotify"
+    },
+    {
+      "group": "misheard",
+      "expected": "spotify",
+      "phrase": "Open spotty five",
+      "raw": "spotify",
+      "ms": 444.588,
+      "guarded": "none",
+      "confirm": "open spotify"
+    },
+    {
+      "group": "misheard",
+      "expected": "spotify",
+      "phrase": "Open spot a fly",
+      "raw": "spotify",
+      "ms": 427.944,
+      "guarded": "none",
+      "confirm": "open spotify"
+    },
+    {
+      "group": "misheard",
+      "expected": "spotify",
+      "phrase": "Open Spottify",
+      "raw": "spotify",
+      "ms": 460.298,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "misheard",
+      "expected": "spotify",
+      "phrase": "Open spot i fy",
+      "raw": "spotify",
+      "ms": 440.782,
+      "guarded": "none",
+      "confirm": "open spotify"
+    },
+    {
+      "group": "misheard",
+      "expected": "spotify",
+      "phrase": "Open spotty fi",
+      "raw": "spotify",
+      "ms": 458.355,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "misheard",
+      "expected": "notepad",
+      "phrase": "Open Note Pad.",
+      "raw": "notepad",
+      "ms": 487.487,
+      "guarded": "none",
+      "confirm": "open notepad"
+    },
+    {
+      "group": "misheard",
+      "expected": "notepad",
+      "phrase": "Launch note pad",
+      "raw": "notepad",
+      "ms": 469.49,
+      "guarded": "none",
+      "confirm": "open notepad"
+    },
+    {
+      "group": "misheard",
+      "expected": "notepad",
+      "phrase": "Open note pat",
+      "raw": "notepad",
+      "ms": 440.07,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "misheard",
+      "expected": "notepad",
+      "phrase": "Open Nope Pad",
+      "raw": "notepad",
+      "ms": 460.542,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "misheard",
+      "expected": "chrome",
+      "phrase": "Open Krome",
+      "raw": "chrome",
+      "ms": 486.194,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "misheard",
+      "expected": "chrome",
+      "phrase": "Open Crow",
+      "raw": "chrome",
+      "ms": 479.399,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "opens 45",
+      "raw": "spotify",
+      "ms": 427.815,
+      "guarded": "none",
+      "confirm": "open spotify"
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Open 45",
+      "raw": "notepad",
+      "ms": 425.964,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Don't open Spotify",
+      "raw": "min",
+      "ms": 486.682,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Do not launch Notepad",
+      "raw": "notepad",
+      "ms": 458.155,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Never open Chrome",
+      "raw": "chrome",
+      "ms": 446.546,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Don't minimize Spotify",
+      "raw": "min",
+      "ms": 415.129,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Do not maximize Notepad",
+      "raw": "max",
+      "ms": 428.757,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Is Spotify open?",
+      "raw": "spotify",
+      "ms": 465.239,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Is Notepad maximized?",
+      "raw": "max",
+      "ms": 488.549,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "What is Chrome?",
+      "raw": "chrome",
+      "ms": 474.723,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Close Spotify",
+      "raw": "min",
+      "ms": 443.337,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Open Chrome and Notepad",
+      "raw": "chrome",
+      "ms": 490.395,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Open Spotify then minimize it",
+      "raw": "min",
+      "ms": 437.575,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Open my browser",
+      "raw": "chrome",
+      "ms": 456.526,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Forget it",
+      "raw": "none",
+      "ms": 399.006,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Type open Spotify",
+      "raw": "spotify",
+      "ms": 465.812,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Search for Notepad",
+      "raw": "notepad",
+      "ms": 484.281,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Spotify",
+      "raw": "spotify",
+      "ms": 458.381,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Open the app",
+      "raw": "chrome",
+      "ms": 505.751,
+      "guarded": "none",
+      "confirm": null
+    },
+    {
+      "group": "abstain",
+      "expected": "none",
+      "phrase": "Can you tell me about Spotify?",
+      "raw": "none",
+      "ms": 475.071,
+      "guarded": "none",
+      "confirm": null
+    }
+  ]
+}

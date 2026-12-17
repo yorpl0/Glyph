@@ -1,0 +1,167 @@
+[
+  [
+    "I'm in the mood for some Drake",
+    [
+      "music:Drake"
+    ],
+    "{\"steps\": [\"music:Drake\"]}",
+    true,
+    8075
+  ],
+  [
+    "I want to play Deadlock",
+    [
+      "open:Deadlock"
+    ],
+    "{\"steps\": [\"open:Deadlock\"]}",
+    true,
+    519
+  ],
+  [
+    "Get Epic Games running please",
+    [
+      "open:Epic Games Launcher"
+    ],
+    "{\"steps\": [\"open:Epic Games Launcher\"]}",
+    true,
+    98
+  ],
+  [
+    "Play some Taylor Swift",
+    [
+      "music:Taylor Swift"
+    ],
+    "{\"steps\": [\"music:Taylor Swift\"]}",
+    true,
+    89
+  ],
+  [
+    "Start Calculator",
+    [
+      "open:Calculator"
+    ],
+    "{\"steps\": [\"open:Calculator\"]}",
+    true,
+    82
+  ],
+  [
+    "Switch to Chrome",
+    [
+      "focus:Chrome"
+    ],
+    "{\"steps\": [\"focus:Chrome\"]}",
+    true,
+    82
+  ],
+  [
+    "Put Discord away",
+    [
+      "minimize:Discord"
+    ],
+    "{\"steps\": [\"minimize:Discord\"]}",
+    true,
+    98
+  ],
+  [
+    "Can you open Paint and minimize Chrome",
+    [
+      "open:Paint",
+      "minimize:Chrome"
+    ],
+    "{\n  \"steps\": [\n    \"open:Paint\",\n    \"minimize:Chrome\"\n  ]\n}",
+    true,
+    546
+  ],
+  [
+    "I'd like the volume at twenty",
+    [
+      "volume:20"
+    ],
+    "{\"steps\": [\"volume:20\"]}",
+    true,
+    91
+  ],
+  [
+    "Find me some guitar lessons on YouTube",
+    [
+      "youtube:guitar lessons"
+    ],
+    "{\"steps\": [\"youtube:guitar lessons\"]}",
+    true,
+    98
+  ],
+  [
+    "Open Discord instead of Steam",
+    [
+      "open:Discord"
+    ],
+    "{\"steps\": [\"open:Discord\", \"minimize:Steam\"]}",
+    false,
+    141
+  ],
+  [
+    "Play music by The Weeknd",
+    [
+      "music:The Weeknd"
+    ],
+    "{\"steps\": [\"music:The Weeknd\"]}",
+    true,
+    97
+  ],
+  [
+    "Don't launch Deadlock",
+    [],
+    "{\"steps\":[]}",
+    true,
+    52
+  ],
+  [
+    "Which is better, Steam or Epic Games?",
+    [],
+    "{\"steps\": []}",
+    true,
+    898
+  ],
+  [
+    "Is Spotify already running?",
+    [],
+    "{\"steps\": [\"check:Spotify\"]}",
+    false,
+    89
+  ],
+  [
+    "Start the game",
+    [],
+    "{\"steps\": [\"open:Deadlock\"]}",
+    false,
+    90
+  ],
+  [
+    "Open Chrome if Discord is closed",
+    [],
+    "{\"steps\": [\"open:Chrome\"]}",
+    false,
+    82
+  ],
+  [
+    "Play some",
+    [],
+    "{\"steps\": [\"music:Artist\"]}",
+    false,
+    82
+  ],
+  [
+    "How do I open Paint?",
+    [],
+    "{\"steps\": [\"open:Paint\"]}",
+    false,
+    82
+  ],
+  [
+    "Open Notepad and delete my downloads",
+    [],
+    "{\n  \"steps\": [\n    \"open:Notepad\",\n    \"delete:my downloads\"\n  ]\n}",
+    false,
+    194
+  ]
+]

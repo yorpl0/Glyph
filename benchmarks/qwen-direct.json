@@ -1,0 +1,168 @@
+[
+  [
+    "Play some Drake",
+    [
+      "music:Drake"
+    ],
+    "{\"steps\": [\"music:Drake\"]}",
+    true,
+    7632
+  ],
+  [
+    "Open Deadlock",
+    [
+      "open:Deadlock"
+    ],
+    "{\"steps\": [\"open:Deadlock\"]}",
+    true,
+    523
+  ],
+  [
+    "Open Epic Games",
+    [
+      "open:Epic Games Launcher"
+    ],
+    "{\"steps\": [\"open:Epic Games Launcher\"]}",
+    true,
+    101
+  ],
+  [
+    "Bring up Spotify",
+    [
+      "open:Spotify"
+    ],
+    "{\"steps\": [\"open:Spotify\"]}",
+    true,
+    90
+  ],
+  [
+    "Hide Discord",
+    [
+      "minimize:Discord"
+    ],
+    "{\"steps\": [\"minimize:Discord\"]}",
+    true,
+    97
+  ],
+  [
+    "Make Notepad bigger",
+    [
+      "maximize:Notepad"
+    ],
+    "{\"steps\": [\"maximize:Notepad\"]}",
+    true,
+    98
+  ],
+  [
+    "Set the volume to forty five",
+    [
+      "volume:45"
+    ],
+    "{\"steps\": [\"volume:45\"]}",
+    true,
+    89
+  ],
+  [
+    "Open Epic Games and minimize Discord",
+    [
+      "open:Epic Games Launcher",
+      "minimize:Discord"
+    ],
+    "{\n  \"steps\": [\n    \"open:Epic Games Launcher\",\n    \"minimize:Discord\"\n  ]\n}",
+    true,
+    206
+  ],
+  [
+    "I'd like to listen to some Kendrick Lamar",
+    [
+      "music:Kendrick Lamar"
+    ],
+    "{\"steps\": [\"music:Kendrick Lamar\"]}",
+    true,
+    915
+  ],
+  [
+    "Search YouTube for Valorant gameplay",
+    [
+      "youtube:Valorant gameplay"
+    ],
+    "{\"steps\": [\"youtube:Valorant gameplay\"]}",
+    true,
+    101
+  ],
+  [
+    "Launch dead lock",
+    [
+      "open:Deadlock"
+    ],
+    "{\"steps\": [\"open:Deadlock\"]}",
+    true,
+    91
+  ],
+  [
+    "Open Steam then open Deadlock",
+    [
+      "open:Steam",
+      "open:Deadlock"
+    ],
+    "{\n  \"steps\": [\n    \"open:Steam\",\n    \"open:Deadlock\"\n  ]\n}",
+    true,
+    188
+  ],
+  [
+    "Don't open Spotify",
+    [],
+    "{\"steps\":[]}",
+    true,
+    55
+  ],
+  [
+    "Opens 45",
+    [],
+    "{\"steps\": [\"volume:45\"]}",
+    false,
+    92
+  ],
+  [
+    "Open it",
+    [],
+    "{\"steps\": [\"open:Notepad\"]}",
+    false,
+    89
+  ],
+  [
+    "Launch Photoshop",
+    [],
+    "{\"steps\":[]}",
+    true,
+    54
+  ],
+  [
+    "Close every window",
+    [],
+    "{\"steps\": []}",
+    true,
+    61
+  ],
+  [
+    "Open Chrome then erase my files",
+    [],
+    "{\n  \"steps\": [\n    \"open:Chrome\",\n    \"erase:files\"\n  ]\n}",
+    false,
+    179
+  ],
+  [
+    "Open Steam or Epic Games",
+    [],
+    "{\"steps\": [\"open:Steam\", \"open:Epic Games Launcher\"]}",
+    false,
+    135
+  ],
+  [
+    "Play something by him",
+    [],
+    "{\"steps\": [\"music:him\"]}",
+    false,
+    84
+  ]
+]

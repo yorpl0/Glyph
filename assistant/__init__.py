@@ -1,0 +1,1 @@
+"""Windows desktop command assistant."""

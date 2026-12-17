@@ -1,0 +1,17 @@
+[project]
+name = "desktop-assistant"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "psutil", "watchdog", "pywin32", "pywinauto", "comtypes", "pynput", "pycaw", "screen-brightness-control", "rapidfuzz", "yt-dlp"]
+
+[project.optional-dependencies]
+voice = ["sounddevice", "faster-whisper", "sherpa-onnx"]
+cuda = ["nvidia-cublas-cu12==12.9.2.10"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["assistant*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["hardware: opt-in Windows hardware checks"]
